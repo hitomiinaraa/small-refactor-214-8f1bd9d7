@@ -9,3 +9,4 @@ const line =
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
+// Steady output, run after run, is its own quiet promise.
